@@ -1,0 +1,164 @@
+{
+  "_meta": {
+    "description": "Seed fixtures for the Appointment Waitlist challenge. Portable across any stack — import into your datastore however fits (SQL seeds, ORM factories, in-memory, etc.).",
+    "timezone_note": "All timestamps are ISO-8601 with an explicit -04:00 offset (America/New_York, EDT in April). You can rebase them to whatever zone you prefer",
+    "coverage_note": "All slots fall on a single day (2026-04-23). 4 of 16 slots are already booked. Slot 7 (Dr. Rivera, 15:00) is a deliberately 'popular' slot — a good default target for exercising the waitlist."
+  },
+
+  "patients": [
+    {
+      "id": 1,
+      "name": "Alex Morgan",
+      "email": "alex.morgan@example.com",
+      "phone": "+1-555-0101"
+    },
+    {
+      "id": 2,
+      "name": "Priya Shah",
+      "email": "priya.shah@example.com",
+      "phone": "+1-555-0102"
+    },
+    {
+      "id": 3,
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "phone": "+1-555-0103"
+    },
+    {
+      "id": 4,
+      "name": "Sam Jones",
+      "email": "sam.jones@example.com",
+      "phone": "+1-555-0104"
+    },
+    {
+      "id": 5,
+      "name": "Taylor Kim",
+      "email": "taylor.kim@example.com",
+      "phone": "+1-555-0105"
+    }
+  ],
+
+  "care_providers": [
+    { "id": 1, "name": "Dr. Elena Rivera", "role": "veterinarian" },
+    { "id": 2, "name": "Dr. Marcus Chen", "role": "veterinarian" },
+    { "id": 3, "name": "Jess Patel", "role": "vet_tech" }
+  ],
+
+  "appointment_slots": [
+    {
+      "id": 1,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T09:00:00-04:00",
+      "ends_at": "2026-04-23T09:30:00-04:00"
+    },
+    {
+      "id": 2,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T09:30:00-04:00",
+      "ends_at": "2026-04-23T10:00:00-04:00"
+    },
+    {
+      "id": 3,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T10:00:00-04:00",
+      "ends_at": "2026-04-23T10:30:00-04:00"
+    },
+    {
+      "id": 4,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T10:30:00-04:00",
+      "ends_at": "2026-04-23T11:00:00-04:00"
+    },
+    {
+      "id": 5,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T11:00:00-04:00",
+      "ends_at": "2026-04-23T11:30:00-04:00"
+    },
+    {
+      "id": 6,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T11:30:00-04:00",
+      "ends_at": "2026-04-23T12:00:00-04:00"
+    },
+    {
+      "id": 7,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T15:00:00-04:00",
+      "ends_at": "2026-04-23T15:30:00-04:00"
+    },
+    {
+      "id": 8,
+      "care_provider_id": 1,
+      "starts_at": "2026-04-23T15:30:00-04:00",
+      "ends_at": "2026-04-23T16:00:00-04:00"
+    },
+
+    {
+      "id": 9,
+      "care_provider_id": 2,
+      "starts_at": "2026-04-23T09:00:00-04:00",
+      "ends_at": "2026-04-23T09:30:00-04:00"
+    },
+    {
+      "id": 10,
+      "care_provider_id": 2,
+      "starts_at": "2026-04-23T09:30:00-04:00",
+      "ends_at": "2026-04-23T10:00:00-04:00"
+    },
+    {
+      "id": 11,
+      "care_provider_id": 2,
+      "starts_at": "2026-04-23T14:00:00-04:00",
+      "ends_at": "2026-04-23T14:30:00-04:00"
+    },
+    {
+      "id": 12,
+      "care_provider_id": 2,
+      "starts_at": "2026-04-23T14:30:00-04:00",
+      "ends_at": "2026-04-23T15:00:00-04:00"
+    },
+    {
+      "id": 13,
+      "care_provider_id": 2,
+      "starts_at": "2026-04-23T15:00:00-04:00",
+      "ends_at": "2026-04-23T15:30:00-04:00"
+    },
+    {
+      "id": 14,
+      "care_provider_id": 2,
+      "starts_at": "2026-04-23T15:30:00-04:00",
+      "ends_at": "2026-04-23T16:00:00-04:00"
+    },
+
+    {
+      "id": 15,
+      "care_provider_id": 3,
+      "starts_at": "2026-04-23T11:00:00-04:00",
+      "ends_at": "2026-04-23T11:30:00-04:00"
+    },
+    {
+      "id": 16,
+      "care_provider_id": 3,
+      "starts_at": "2026-04-23T11:30:00-04:00",
+      "ends_at": "2026-04-23T12:00:00-04:00"
+    }
+  ],
+
+  "appointments": [
+    {
+      "id": 1,
+      "slot_id": 1,
+      "patient_id": 1,
+      "notes": "Annual wellness check"
+    },
+    {
+      "id": 2,
+      "slot_id": 7,
+      "patient_id": 3,
+      "notes": "Possible ear infection — left ear"
+    },
+    { "id": 3, "slot_id": 11, "patient_id": 2, "notes": null },
+    { "id": 4, "slot_id": 16, "patient_id": 4, "notes": null }
+  ]
+}

@@ -1,0 +1,58 @@
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDEs & editors ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+.zed/
+.nova/
+.cursor/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ── Backend (Laravel) — vendor & secrets ──────────────────────────────────────
+backend/vendor/
+backend/.env
+backend/.env.backup
+backend/.env.production
+backend/.phpunit.cache
+backend/.phpunit.result.cache
+backend/storage/logs/*
+backend/storage/*.key
+backend/storage/pail/
+backend/public/build/
+backend/public/hot
+backend/public/storage
+backend/node_modules/
+backend/auth.json
+backend/_ide_helper.php
+backend/_ide_helper_models.php
+backend/.phpactor.json
+
+# ── Frontend (Next.js) — build output & secrets ───────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env.local
+frontend/.env*.local
+frontend/.vercel/
+frontend/coverage/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# ── Project-level secrets & planning files ────────────────────────────────────
+*.txt
+CLAUDE.md
+.claude/
